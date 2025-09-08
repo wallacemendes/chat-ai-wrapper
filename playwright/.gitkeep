@@ -1,0 +1,2 @@
+# This file ensures the playwright/.auth directory is included in git
+# while the actual session files will be ignored by .gitignore
